@@ -1,0 +1,43 @@
+{
+  "spec": "qsf/0.1",
+  "id": "synthetic-opm-demo",
+  "sensor": {
+    "type": "opm-magnetometer",
+    "vendor": "",
+    "model": "",
+    "serial": ""
+  },
+  "site": {
+    "name": "",
+    "lat": null,
+    "lon": null,
+    "elevation_m": null
+  },
+  "time": {
+    "base": "UTC",
+    "start": "2026-01-01T00:00:00Z",
+    "unit": "s",
+    "sample_rate_hz": 100,
+    "clock_source": "GPS-disciplined"
+  },
+  "channels": [
+    {
+      "name": "bz",
+      "quantity": "magnetic_flux_density",
+      "unit": "T",
+      "axis": "z",
+      "frame": "sensor",
+      "range": [
+        -0.0001,
+        0.0001
+      ]
+    }
+  ],
+  "calibration": {
+    "date": "",
+    "method": "",
+    "certificate": ""
+  },
+  "license": "CC-BY-4.0",
+  "note": "Synthetic data generated for the example, not a real measurement."
+}

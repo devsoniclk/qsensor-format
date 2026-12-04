@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qsensor-format"
+version = "0.1.0"
+description = "QSF: an open data format for quantum sensor recordings, with validation and Allan deviation."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+qsf = "qsensor_format.cli:main"
+
+[tool.setuptools]
+packages = ["qsensor_format"]
