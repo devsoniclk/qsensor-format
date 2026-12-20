@@ -16,3 +16,6 @@ qsf = "qsensor_format.cli:main"
 
 [tool.setuptools]
 packages = ["qsensor_format"]
+
+[tool.setuptools.package-data]
+qsensor_format = ["py.typed"]
